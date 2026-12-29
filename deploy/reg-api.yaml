@@ -13,7 +13,7 @@ spec:
     spec:
       containers:
       - name: api
-        image: ghcr.io/sohing/cancer-reg-api:REPLACE_WITH_COMMIT_SHA
+        image: ghcr.io/sohing/cancer-reg-api:0cd0b26b725f42facc757c3160717acc6ea8b41f
         env:
         - { name: MLFLOW_TRACKING_URI, value: "http://172.31.50.199:5000" }
         - { name: MODEL_URI, value: "models:/s20226738-cancer@champion" }
